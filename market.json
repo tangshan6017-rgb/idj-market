@@ -1,0 +1,82 @@
+{
+ "updated": "2026-12-15",
+ "items": [
+  {
+   "cat": "插件订阅",
+   "name": "官方插件订阅（74个插件）",
+   "url": "https://my-name-is-alan.github.io/idj-plugins/subscription.json",
+   "entry": "我的 → 插件管理 → 添加订阅地址",
+   "status": "ok"
+  },
+  {
+   "cat": "TVBox",
+   "name": "小盒子多仓",
+   "url": "http://xhztv.top/dc",
+   "entry": "我的 → 片源管理 → TVBox 配置",
+   "status": "ok"
+  },
+  {
+   "cat": "TVBox",
+   "name": "老刘备单仓",
+   "url": "https://raw.liucn.cc/box/m.json",
+   "entry": "我的 → 片源管理 → TVBox 配置",
+   "status": "ok"
+  },
+  {
+   "cat": "TVBox",
+   "name": "高天流云单仓",
+   "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+   "entry": "我的 → 片源管理 → TVBox 配置",
+   "status": "ok"
+  },
+  {
+   "cat": "CMS采集站",
+   "name": "量子资源",
+   "url": "https://cj.lziapi.com/api.php/provide/vod/",
+   "entry": "我的 → 片源管理 → CMS",
+   "status": "ok"
+  },
+  {
+   "cat": "CMS采集站",
+   "name": "暴风资源",
+   "url": "https://bfzyapi.com/api.php/provide/vod/",
+   "entry": "我的 → 片源管理 → CMS",
+   "status": "ok"
+  },
+  {
+   "cat": "CMS采集站",
+   "name": "光速资源",
+   "url": "https://api.guangsuapi.com/api.php/provide/vod",
+   "entry": "我的 → 片源管理 → CMS",
+   "status": "ok"
+  },
+  {
+   "cat": "直播M3U",
+   "name": "iptv-org 中国频道",
+   "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
+   "entry": "我的 → 直播 → 添加 M3U",
+   "status": "ok"
+  },
+  {
+   "cat": "直播M3U",
+   "name": "iptv-org 全球频道",
+   "url": "https://iptv-org.github.io/iptv/index.m3u",
+   "entry": "我的 → 直播 → 添加 M3U",
+   "status": "ok"
+  },
+  {
+   "cat": "阅读书源",
+   "name": "XIU2 精品书源",
+   "url": "https://legado.aoaostar.com/sources/b778fe6b.json",
+   "entry": "小说 → 书源管理 → 导入",
+   "status": "ok"
+  },
+  {
+   "cat": "阅读书源",
+   "name": "aoaostar 书源合集",
+   "url": "https://legado.aoaostar.com/sources/71e56d4f.json",
+   "entry": "小说 → 书源管理 → 导入",
+   "status": "ok"
+  }
+ ]
+}
