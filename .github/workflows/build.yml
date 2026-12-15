@@ -10,7 +10,7 @@ jobs:
       - name: Compile and package unsigned IPA
         run: |
           mkdir -p Payload/Market.app
-          xcrun -sdk iphoneos swiftc -target arm64-apple-ios16.0 -O main.swift -o Payload/Market.app/Market
+          xcrun -sdk iphoneos swiftc -parse-as-library -target arm64-apple-ios16.0 -O main.swift -o Payload/Market.app/Market
           cp Info.plist index.html Payload/Market.app/
           zip -r Market-unsigned.ipa Payload
       - name: Release
