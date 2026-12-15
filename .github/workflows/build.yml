@@ -1,0 +1,20 @@
+name: build-ipa
+on: [push, workflow_dispatch]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile and package unsigned IPA
+        run: |
+          mkdir -p Payload/Market.app
+          xcrun -sdk iphoneos swiftc -target arm64-apple-ios16.0 -O main.swift -o Payload/Market.app/Market
+          cp Info.plist index.html Payload/Market.app/
+          zip -r Market-unsigned.ipa Payload
+      - name: Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0
+          files: Market-unsigned.ipa
